@@ -1,5 +1,10 @@
 ## Hi, I'm Ilmari
 
+[![Website](https://img.shields.io/badge/Website-ilmarivahteristo.com-39d98a?logo=gnometerminal&logoColor=39d98a&labelColor=0d1117)](https://ilmarivahteristo.com/?utm_source=github)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilmari%20Vahteristo-blue?logo=linkedin)](https://www.linkedin.com/in/ilmariv/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-papers-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=cN6lZe8AAAAJ)
+[![Email](https://img.shields.io/badge/Email-i.vahteristo%40gmail.com-red?logo=gmail&logoColor=white)](mailto:i.vahteristo@gmail.com)
+
 I'm a computer vision and ML engineer from Finland. I like hard problems that don't have a good answer yet, and I like it even more when the solution ends up working in the real world. Here are some of the projects I've had the most fun with.
 
 ### Projects
