@@ -1,38 +1,27 @@
-# Ilmari Vahteristo
+## Hi, I'm Ilmari
 
-[![Website](https://img.shields.io/badge/Website-ilmarivahteristo.com-39d98a?logo=gnometerminal&logoColor=39d98a&labelColor=0d1117)](https://ilmarivahteristo.com/?utm_source=github)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilmari%20Vahteristo-blue?logo=linkedin)](https://www.linkedin.com/in/ilmariv/)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-papers-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=cN6lZe8AAAAJ)
-[![Email](https://img.shields.io/badge/Email-i.vahteristo%40gmail.com-red?logo=gmail&logoColor=white)](mailto:i.vahteristo@gmail.com)
+I'm a computer vision and ML engineer from Finland. I like hard problems that don't have a good answer yet, and I like it even more when the solution ends up working in the real world. Here are some of the projects I've had the most fun with.
 
-I like hard problems that do not yet have a good answer, and I like making systems that work in the real world reliably, at scale. I build perception systems: cameras, LiDAR, radar and lasers on edge hardware, in factories and heavy industry. At a seven-person startup I worked directly with customers and built four systems that are now deployed.
+### Projects
 
-I don't only like solving problems, I also like helping define them: in one project the customer wanted to drive their conveyor faster, and the real bottleneck turned out to be a 50 ms filter on their photocells.
+[Moska](https://moska.eu/) is a Finnish card game. I made an AI player for it in my BSc thesis in 2023, and this year I came back to it, made a new website and improved the AI. You can play against it at moska.eu. I also tested how well LLMs play a game they have basically no data on. The best one got close to a beginner human, so my thesis bot is still safe. ([engine](https://github.com/ilmari99/MoskaEngine))
 
-Based in Helsinki and open to new opportunities, including contract work through my sole proprietorship.
+[polygate](https://github.com/ilmari99/polygate) is an MCP server that lets LLMs research and trade on Polymarket. You can point Claude, Cursor or VS Code at it, and your agent can read markets, prices and your account, and place trades. There is also a [read-only version](https://github.com/ilmari99/polygate-connector) that doesn't need a login.
 
-### Highlights
+[Spherical codes](https://github.com/ilmari99/Spherical-code-solver) is the problem of placing points on a multidimensional sphere as far from each other as possible. I worked on it for most of 2026, and my annealing solver broke thousands of records on [spherical-codes.org](https://spherical-codes.org/). ([paper](https://arxiv.org/abs/2610.19988))
 
-- **Virelabs (2025–26):** at a seven-person startup, built four perception systems that are now deployed. Multi-camera tracking through occlusions (5 cm at 6 m), 3D reconstruction of moving vehicles (line cameras, LiDAR and radar, 4 cm), veneer quality control by laser triangulation (0.5 mm from over 1 m), and industrial OCR (99.9 %).
-- **Spherical codes:** sole-author paper. My solver broke over 5,000 records on [spherical-codes.org](https://spherical-codes.org/). [paper](https://arxiv.org/abs/2610.19988) · [code](https://github.com/ilmari99/Spherical-code-solver)
-- **Limited-angle CT:** first-author paper at SCIA 2025 (Springer LNCS): CT reconstruction from only 12 training samples, with deep priors and regularization. [paper](https://arxiv.org/abs/2502.12293) · [code](https://github.com/ilmari99/data-efficient-lact)
-- **MSc thesis:** LiDAR-only motion estimation and 3D reconstruction of moving trucks, with no IMU or wheel encoders. 37.1 mm inlier RMSE on six real recordings. [thesis](https://urn.fi/URN:NBN:fi-fe2025082784786)
-- **LLM agents:** [polygate](https://github.com/ilmari99/polygate), an MCP server that lets agents research and trade Polymarket, and an autonomous agent of mine that trades real money with it, profitably. Multi-agent research loops, built before Karpathy's autoresearch. A Finnish GPT-3 fine-tuned on 13,000 student-chat messages, as a Telegram bot ([teekkarialy](https://github.com/ilmari99/teekkarialy)). And the assistant on [my website](https://ilmarivahteristo.com/?utm_source=github), which answers questions about me.
-- **Moska:** a self-play agent for a Finnish card game, now also a benchmark of how LLMs play a game they have never seen. [moska.eu](https://moska.eu/) · [BSc thesis](https://urn.fi/URN:NBN:fi-fe2023051644576)
-- **Competitions:** won the ElevenLabs challenge at Junction 2025 ([demo](https://youtu.be/WhviYsdgZNE)); top 5 % at Junction 2024 ([demo](https://www.youtube.com/watch?v=jerwB3SQ5Ok)); gold medal in Kaggle's LLM 20 Questions, 7th of 800; 1st of 20 teams in Visma's coding competition; 3rd of 10 universities at IndySCC 2022, winning its 24-hour HPL challenge.
+In Kaggle's [LLM 20 Questions](https://github.com/ilmari99/kaggle-llm-20-questions) competition, an LLM running locally on a 16 GB GPU had to play 20 Questions against other bots. I used an 8-bit Llama 3.1 8B with a hand-coded tree for the first questions and a chain-of-thought prompt, since reasoning models hadn't been released yet.
 
-### Code worth a look
+My [website](https://ilmarivahteristo.com/?utm_source=github) looks like a terminal, but you click the commands instead of typing them. You can also grab the letters and pull the lines apart. It has an AI that answers questions about me, and I read the chats.
 
-| Repository | What it is |
-| :--- | :--- |
-| [Spherical-code-solver](https://github.com/ilmari99/Spherical-code-solver) | The solver behind the spherical-codes paper. |
-| [data-efficient-lact](https://github.com/ilmari99/data-efficient-lact) | Code for the limited-angle CT paper. |
-| [polygate](https://github.com/ilmari99/polygate) | An MCP server that lets LLM agents research and trade Polymarket prediction markets. |
-| [kaggle-llm-20-questions](https://github.com/ilmari99/kaggle-llm-20-questions) | Gold medal, 7th of 800: alphabetical binary search, then a local Llama 3.1 8B. |
-| [DigitRecognition3D](https://github.com/ilmari99/DigitRecognition3D) | 3D digit recognition: the best score in 2024 in a course competition running since 2016. |
+### Unfinished projects (private for now)
 
-More: [stock-direction transformer](https://github.com/ilmari99/stonk-prediction) · [Google Foobar solutions](https://github.com/ilmari99/google-foobar) · coursework in [Gaussian processes](https://github.com/ilmari99/GaussianProcessRegression), [LWE cryptography](https://github.com/ilmari99/learning-with-errors), [Math for ML](https://github.com/ilmari99/M4ML-recommendation-algorithm) and [embedded C](https://github.com/ilmari99/embedded-systems-project).
+A JEPA world model that I coded from scratch. There is no policy network, the actions are optimized with gradient descent through the model. It solved pole balancing and mountain car, but I never got the bipedal walker to work, and I still don't know why. I plan to get back to it.
 
-**Stack:** Python · PyTorch · TensorFlow · ONNX · OpenCV · scikit-learn · C · Linux · Docker · Git
+A hockey tracker for my Garmin watch. Garmin's hockey app basically only records heart rate, and GPS doesn't work inside a rink, so I trained a model to estimate my speed and whether I'm on the ice from the watch's IMU data.
 
-I analysed 40,000 of my own code edits from 4.5 years: the AI-generated or copied share rose from 5 % in 2022 to nearly 90 % in mid-2026. [post](https://www.linkedin.com/feed/update/urn:li:activity:7524097559817052161/)
+### How I code now
+
+I analyzed over 40,000 of my own code edits from the last 4.5 years. In 2022 about 5% of them were AI generated or copied, and by mid 2026 it was nearly 90%. Nowadays most of what I write is Markdown and LaTeX, not code. ([post](https://www.linkedin.com/feed/update/urn:li:activity:7524097559817052161/))
+
+More about my work, papers and CV is on [my website](https://ilmarivahteristo.com/?utm_source=github). I'm based in Helsinki and open to new roles and contract work.
